@@ -1,0 +1,217 @@
+{
+  "v": 1,
+  "source": "CoinMarketCal · öffentlicher Auszug",
+  "fetchedAt": "2026-12-05T18:13:19.523Z",
+  "page": "https://coinmarketcal.com/en/",
+  "coverage": "Öffentlicher Ausschnitt, keine vollständige API-Historie",
+  "events": [
+    {
+      "id": "cmc-101984",
+      "t": 1795996800000,
+      "end": 1796515200000,
+      "dayOnly": true,
+      "title": "Confidential Compute Vote",
+      "coins": [
+        "FLR"
+      ],
+      "category": "Other",
+      "url": "https://coinmarketcal.com/event/confidential-compute-vote-97705021-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102260",
+      "t": 1796169600000,
+      "end": 1796688000000,
+      "dayOnly": true,
+      "title": "Year 4 Emissions Vote",
+      "coins": [
+        "RENDER"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/year-4-emissions-vote-84931426-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102058",
+      "t": 1796169600000,
+      "end": 1797292800000,
+      "dayOnly": true,
+      "title": "Token Migration",
+      "coins": [
+        "PNUT"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/token-migration-82386571-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102436",
+      "t": 1796256000000,
+      "end": 1797465600000,
+      "dayOnly": true,
+      "title": "Reserve Burn Vote",
+      "coins": [
+        "CRO"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/reserve-burn-vote-44625617-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-97688",
+      "t": 1788220800000,
+      "end": 1798675200000,
+      "dayOnly": true,
+      "title": "First Token Buyback",
+      "coins": [
+        "VSN"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/first-token-buyback-63131711-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-98176",
+      "t": 1796428800000,
+      "end": 1799020800000,
+      "dayOnly": true,
+      "title": "Dijkstra Fork Window",
+      "coins": [
+        "ADA"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/dijkstra-fork-window-08092091-3",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99869",
+      "t": 1792454400000,
+      "end": 1801353600000,
+      "dayOnly": true,
+      "title": "Season 2 Claims",
+      "coins": [
+        "CHIP"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/season-2-claims-48163972-4",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99474",
+      "t": 1794873600000,
+      "end": 1802822400000,
+      "dayOnly": true,
+      "title": "1:1 Token Migration",
+      "coins": [
+        "CPOOL"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/1-1-token-migration-49496300-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102481",
+      "t": 1796428800000,
+      "end": 1804204800000,
+      "dayOnly": true,
+      "title": "Final Redemption Window",
+      "coins": [
+        "NIGHT"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/final-redemption-window-37442922-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99867",
+      "t": 1792022400000,
+      "end": 1807660800000,
+      "dayOnly": true,
+      "title": "Season 3 Begins",
+      "coins": [
+        "CHIP"
+      ],
+      "category": "Staking/Farming",
+      "url": "https://coinmarketcal.com/event/season-3-begins-48163972-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-101431",
+      "t": 1796515200000,
+      "end": 1796515200000,
+      "dayOnly": true,
+      "title": "~1.2% Supply Unlock",
+      "coins": [
+        "GRAM"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/token-unlock-86657300-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-101713",
+      "t": 1796601600000,
+      "end": 1796601600000,
+      "dayOnly": true,
+      "title": "4.3% Supply Unlock",
+      "coins": [
+        "OPEN"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/5-2-supply-unlock-c644a95b-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102392",
+      "t": 1796601600000,
+      "end": 1796601600000,
+      "dayOnly": true,
+      "title": "Post-Quantum Upgrade",
+      "coins": [
+        "XVG"
+      ],
+      "category": "Release",
+      "url": "https://coinmarketcal.com/event/post-quantum-upgrade-41397355-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102313",
+      "t": 1796688000000,
+      "end": 1796688000000,
+      "dayOnly": true,
+      "title": "Jenner Hard Fork",
+      "coins": [
+        "BNB"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/jenner-hard-fork-87412833-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-101596",
+      "t": 1796774400000,
+      "end": 1796774400000,
+      "dayOnly": true,
+      "title": "ZetaLabs Launch",
+      "coins": [
+        "ZETA"
+      ],
+      "category": "Release",
+      "url": "https://coinmarketcal.com/event/zetalabs-launch-47259449-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-101170",
+      "t": 1796947200000,
+      "end": 1796947200000,
+      "dayOnly": true,
+      "title": "~2.3% Supply Unlock",
+      "coins": [
+        "IO"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/token-unlock-2cf39bda-1",
+      "source": "CoinMarketCal · öffentlich"
+    }
+  ]
+}
