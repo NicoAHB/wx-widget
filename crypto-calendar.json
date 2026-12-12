@@ -1,0 +1,218 @@
+{
+  "v": 1,
+  "source": "CoinMarketCal · öffentlicher Auszug",
+  "fetchedAt": "2026-12-12T05:58:28.826Z",
+  "page": "https://coinmarketcal.com/en/",
+  "coverage": "Öffentlicher Ausschnitt, keine vollständige API-Historie",
+  "events": [
+    {
+      "id": "cmc-102058",
+      "t": 1796169600000,
+      "end": 1797292800000,
+      "dayOnly": true,
+      "title": "Token Migration",
+      "coins": [
+        "PNUT"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/token-migration-82386571-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102436",
+      "t": 1796256000000,
+      "end": 1797465600000,
+      "dayOnly": true,
+      "title": "Reserve Burn Vote",
+      "coins": [
+        "CRO"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/reserve-burn-vote-44625617-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-97688",
+      "t": 1788220800000,
+      "end": 1798675200000,
+      "dayOnly": true,
+      "title": "First Token Buyback",
+      "coins": [
+        "VSN"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/first-token-buyback-63131711-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99869",
+      "t": 1792454400000,
+      "end": 1801353600000,
+      "dayOnly": true,
+      "title": "Season 2 Claims",
+      "coins": [
+        "CHIP"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/season-2-claims-48163972-4",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99474",
+      "t": 1794873600000,
+      "end": 1802822400000,
+      "dayOnly": true,
+      "title": "1:1 Token Migration",
+      "coins": [
+        "CPOOL"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/1-1-token-migration-49496300-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99361",
+      "t": 1790812800000,
+      "end": 1806451200000,
+      "dayOnly": true,
+      "title": "xChain Deprecation Begins",
+      "coins": [
+        "FOLKS"
+      ],
+      "category": "Other",
+      "url": "https://coinmarketcal.com/event/xchain-deprecation-begins-28033805-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102574",
+      "t": 1796947200000,
+      "end": 1812499200000,
+      "dayOnly": true,
+      "title": "Season 3 Begins",
+      "coins": [
+        "RE"
+      ],
+      "category": "Staking/Farming",
+      "url": "https://coinmarketcal.com/event/season-3-begins-99488553-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-101495",
+      "t": 1797206400000,
+      "end": 1797206400000,
+      "dayOnly": true,
+      "title": "9.8% Supply Unlock",
+      "coins": [
+        "YZY"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/token-unlock-81be9776-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102621",
+      "t": 1797206400000,
+      "end": 1797206400000,
+      "dayOnly": true,
+      "title": "PoS2 Consensus Discussion",
+      "coins": [
+        "XCH"
+      ],
+      "category": "AMA/Team Update",
+      "url": "https://coinmarketcal.com/event/pos2-consensus-discussion-31667375-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102670",
+      "t": 1797206400000,
+      "end": 1797206400000,
+      "dayOnly": true,
+      "title": "Q4 Investor Call",
+      "coins": [
+        "KNTQ"
+      ],
+      "category": "AMA/Team Update",
+      "url": "https://coinmarketcal.com/event/q4-investor-call-68821573-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102751",
+      "t": 1797206400000,
+      "end": 1797811200000,
+      "dayOnly": true,
+      "title": "Foundation Support Vote",
+      "coins": [
+        "B3TR",
+        "VET"
+      ],
+      "category": "Other",
+      "url": "https://coinmarketcal.com/event/foundation-support-vote-13776484-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102760",
+      "t": 1797465600000,
+      "end": 1797465600000,
+      "dayOnly": true,
+      "title": "Burn Governance Decision",
+      "coins": [
+        "SPK"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/burn-governance-decision-95440835-4",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102732",
+      "t": 1797465600000,
+      "end": 1797465600000,
+      "dayOnly": true,
+      "title": "In-App Token Locking",
+      "coins": [
+        "ENA"
+      ],
+      "category": "Release",
+      "url": "https://coinmarketcal.com/event/in-app-token-locking-71259157-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102784",
+      "t": 1797465600000,
+      "end": 1797465600000,
+      "dayOnly": true,
+      "title": "Post-Quantum Key Rotation",
+      "coins": [
+        "TAO"
+      ],
+      "category": "Release",
+      "url": "https://coinmarketcal.com/event/post-quantum-key-rotation-75353755-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102791",
+      "t": 1797552000000,
+      "end": 1797552000000,
+      "dayOnly": true,
+      "title": "~10% Supply Unlock",
+      "coins": [
+        "RE"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/10-supply-unlock-9dd65be0-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102575",
+      "t": 1797552000000,
+      "end": 1802217600000,
+      "dayOnly": true,
+      "title": "Season 2 Reward Claims",
+      "coins": [
+        "RE"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/season-2-reward-claims-99488553-3",
+      "source": "CoinMarketCal · öffentlich"
+    }
+  ]
+}
