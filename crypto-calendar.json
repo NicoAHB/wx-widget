@@ -1,0 +1,178 @@
+{
+  "v": 1,
+  "source": "CoinMarketCal · öffentlicher Auszug",
+  "fetchedAt": "2026-12-19T15:06:08.632Z",
+  "page": "https://coinmarketcal.com/en/",
+  "coverage": "Öffentlicher Ausschnitt, keine vollständige API-Historie",
+  "events": [
+    {
+      "id": "cmc-102280",
+      "t": 1797638400000,
+      "end": 1797638400000,
+      "dayOnly": true,
+      "title": "5.8% Supply Unlock",
+      "coins": [
+        "ELSA"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/5-8-supply-unlock-4e3f9f1b-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-103214",
+      "t": 1797638400000,
+      "end": 1797638400000,
+      "dayOnly": true,
+      "title": "CAS20 Standard Launch",
+      "coins": [
+        "BNB"
+      ],
+      "category": "Release",
+      "url": "https://coinmarketcal.com/event/cas20-standard-launch-70646979-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-103215",
+      "t": 1797638400000,
+      "end": 1797638400000,
+      "dayOnly": true,
+      "title": "Ethereum Bridge Exploit",
+      "coins": [
+        "GALA"
+      ],
+      "category": "Other",
+      "url": "https://coinmarketcal.com/event/ethereum-bridge-exploit-99266893-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102381",
+      "t": 1797206400000,
+      "end": 1797811200000,
+      "dayOnly": true,
+      "title": "DAO Governance Vote",
+      "coins": [
+        "LDO"
+      ],
+      "category": "Other",
+      "url": "https://coinmarketcal.com/event/dao-governance-vote-11131619-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-97688",
+      "t": 1788220800000,
+      "end": 1798675200000,
+      "dayOnly": true,
+      "title": "First Token Buyback",
+      "coins": [
+        "VSN"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/first-token-buyback-63131711-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99869",
+      "t": 1792454400000,
+      "end": 1801353600000,
+      "dayOnly": true,
+      "title": "Season 2 Claims",
+      "coins": [
+        "CHIP"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/season-2-claims-48163972-4",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102575",
+      "t": 1797552000000,
+      "end": 1802217600000,
+      "dayOnly": true,
+      "title": "Season 2 Reward Claims",
+      "coins": [
+        "RE"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/season-2-reward-claims-99488553-3",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99474",
+      "t": 1794873600000,
+      "end": 1802822400000,
+      "dayOnly": true,
+      "title": "1:1 Token Migration",
+      "coins": [
+        "CPOOL"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/1-1-token-migration-49496300-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99361",
+      "t": 1790812800000,
+      "end": 1806451200000,
+      "dayOnly": true,
+      "title": "xChain Deprecation Begins",
+      "coins": [
+        "FOLKS"
+      ],
+      "category": "Other",
+      "url": "https://coinmarketcal.com/event/xchain-deprecation-begins-28033805-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102574",
+      "t": 1796947200000,
+      "end": 1812499200000,
+      "dayOnly": true,
+      "title": "Season 3 Begins",
+      "coins": [
+        "RE"
+      ],
+      "category": "Staking/Farming",
+      "url": "https://coinmarketcal.com/event/season-3-begins-99488553-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-101825",
+      "t": 1797724800000,
+      "end": 1797724800000,
+      "dayOnly": true,
+      "title": "V2 Migration Completion",
+      "coins": [
+        "OZA"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/v2-migration-completion-48965511-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99397",
+      "t": 1797984000000,
+      "end": 1797984000000,
+      "dayOnly": true,
+      "title": "Chain Sunset",
+      "coins": [
+        "EDU"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/edu-chain-sunset-00074672-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-101945",
+      "t": 1798070400000,
+      "end": 1798070400000,
+      "dayOnly": true,
+      "title": "RebateStaking Ends",
+      "coins": [
+        "T"
+      ],
+      "category": "Staking/Farming",
+      "url": "https://coinmarketcal.com/event/rebatestaking-ends-78445920-2",
+      "source": "CoinMarketCal · öffentlich"
+    }
+  ]
+}
