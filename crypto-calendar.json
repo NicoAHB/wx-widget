@@ -1,0 +1,152 @@
+{
+  "v": 1,
+  "source": "CoinMarketCal · öffentlicher Auszug",
+  "fetchedAt": "2026-12-26T17:45:58.033Z",
+  "page": "https://coinmarketcal.com/en/",
+  "coverage": "Öffentlicher Ausschnitt, keine vollständige API-Historie",
+  "events": [
+    {
+      "id": "cmc-101684",
+      "t": 1798243200000,
+      "end": 1798243200000,
+      "dayOnly": true,
+      "title": "~9.3% Supply Unlock",
+      "coins": [
+        "SAHARA"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/9-5-supply-unlock-4941dc4e-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-103348",
+      "t": 1797897600000,
+      "end": 1798329600000,
+      "dayOnly": true,
+      "title": "ASR Extension Vote",
+      "coins": [
+        "JUP"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/asr-extension-vote-08342318-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-97688",
+      "t": 1788220800000,
+      "end": 1798675200000,
+      "dayOnly": true,
+      "title": "First Token Buyback",
+      "coins": [
+        "VSN"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/first-token-buyback-63131711-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-103410",
+      "t": 1797984000000,
+      "end": 1799193600000,
+      "dayOnly": true,
+      "title": "Tokenomics Upgrade Vote",
+      "coins": [
+        "ASTER"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/tokenomics-upgrade-vote-06946795-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99869",
+      "t": 1792454400000,
+      "end": 1801353600000,
+      "dayOnly": true,
+      "title": "Season 2 Claims",
+      "coins": [
+        "CHIP"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/season-2-claims-48163972-4",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102575",
+      "t": 1797552000000,
+      "end": 1802217600000,
+      "dayOnly": true,
+      "title": "Season 2 Reward Claims",
+      "coins": [
+        "RE"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/season-2-reward-claims-99488553-3",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99474",
+      "t": 1794873600000,
+      "end": 1802822400000,
+      "dayOnly": true,
+      "title": "1:1 Token Migration",
+      "coins": [
+        "CPOOL"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/1-1-token-migration-49496300-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99361",
+      "t": 1790812800000,
+      "end": 1806451200000,
+      "dayOnly": true,
+      "title": "xChain Deprecation Begins",
+      "coins": [
+        "FOLKS"
+      ],
+      "category": "Other",
+      "url": "https://coinmarketcal.com/event/xchain-deprecation-begins-28033805-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102574",
+      "t": 1796947200000,
+      "end": 1812499200000,
+      "dayOnly": true,
+      "title": "Season 3 Begins",
+      "coins": [
+        "RE"
+      ],
+      "category": "Staking/Farming",
+      "url": "https://coinmarketcal.com/event/season-3-begins-99488553-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102861",
+      "t": 1797465600000,
+      "end": 1818201600000,
+      "dayOnly": true,
+      "title": "Post-Quantum Claim Launch",
+      "coins": [
+        "SPLD"
+      ],
+      "category": "Release",
+      "url": "https://coinmarketcal.com/event/post-quantum-claim-launch-16107695-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-431",
+      "t": 1798675200000,
+      "end": 1798675200000,
+      "dayOnly": true,
+      "title": "Migration Completion",
+      "coins": [
+        "SODA"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/migration-completion-00946146-1",
+      "source": "CoinMarketCal · öffentlich"
+    }
+  ]
+}
