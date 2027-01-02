@@ -1,0 +1,204 @@
+{
+  "v": 1,
+  "source": "CoinMarketCal · öffentlicher Auszug",
+  "fetchedAt": "2027-01-02T06:51:05.538Z",
+  "page": "https://coinmarketcal.com/en/",
+  "coverage": "Öffentlicher Ausschnitt, keine vollständige API-Historie",
+  "events": [
+    {
+      "id": "cmc-103832",
+      "t": 1798848000000,
+      "end": 1798848000000,
+      "dayOnly": true,
+      "title": "~5.5% Supply Unlock",
+      "coins": [
+        "SOGNI"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/5-5-supply-unlock-07e7bb08-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-101036",
+      "t": 1798848000000,
+      "end": 1798848000000,
+      "dayOnly": true,
+      "title": "14% Supply Unlock",
+      "coins": [
+        "BTW"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/token-unlock-ebbe0182-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-103410",
+      "t": 1797984000000,
+      "end": 1799193600000,
+      "dayOnly": true,
+      "title": "Tokenomics Upgrade Vote",
+      "coins": [
+        "ASTER"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/tokenomics-upgrade-vote-06946795-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99869",
+      "t": 1792454400000,
+      "end": 1801353600000,
+      "dayOnly": true,
+      "title": "Season 2 Claims",
+      "coins": [
+        "CHIP"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/season-2-claims-48163972-4",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102575",
+      "t": 1797552000000,
+      "end": 1802217600000,
+      "dayOnly": true,
+      "title": "Season 2 Reward Claims",
+      "coins": [
+        "RE"
+      ],
+      "category": "Airdrop/Snapshot",
+      "url": "https://coinmarketcal.com/event/season-2-reward-claims-99488553-3",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99474",
+      "t": 1794873600000,
+      "end": 1802822400000,
+      "dayOnly": true,
+      "title": "1:1 Token Migration",
+      "coins": [
+        "CPOOL"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/1-1-token-migration-49496300-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-99361",
+      "t": 1790812800000,
+      "end": 1806451200000,
+      "dayOnly": true,
+      "title": "xChain Deprecation Begins",
+      "coins": [
+        "FOLKS"
+      ],
+      "category": "Other",
+      "url": "https://coinmarketcal.com/event/xchain-deprecation-begins-28033805-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102574",
+      "t": 1796947200000,
+      "end": 1812499200000,
+      "dayOnly": true,
+      "title": "Season 3 Begins",
+      "coins": [
+        "RE"
+      ],
+      "category": "Staking/Farming",
+      "url": "https://coinmarketcal.com/event/season-3-begins-99488553-2",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102861",
+      "t": 1797465600000,
+      "end": 1818201600000,
+      "dayOnly": true,
+      "title": "Post-Quantum Claim Launch",
+      "coins": [
+        "SPLD"
+      ],
+      "category": "Release",
+      "url": "https://coinmarketcal.com/event/post-quantum-claim-launch-16107695-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-103582",
+      "t": 1799020800000,
+      "end": 1799020800000,
+      "dayOnly": true,
+      "title": "Protocol Rollout",
+      "coins": [
+        "PREDICT"
+      ],
+      "category": "Release",
+      "url": "https://coinmarketcal.com/event/protocol-rollout-31460609-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-103650",
+      "t": 1799107200000,
+      "end": 1799107200000,
+      "dayOnly": true,
+      "title": "Conversion Rate Change",
+      "coins": [
+        "QUICK"
+      ],
+      "category": "Fork/Swap",
+      "url": "https://coinmarketcal.com/event/conversion-rate-change-63599916-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102675",
+      "t": 1799107200000,
+      "end": 1799107200000,
+      "dayOnly": true,
+      "title": "First Emissions Cut",
+      "coins": [
+        "VVV"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/first-emissions-cut-51038904-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-103746",
+      "t": 1799193600000,
+      "end": 1799193600000,
+      "dayOnly": true,
+      "title": "9% Supply Unlock",
+      "coins": [
+        "GPT"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/9-supply-unlock-f186d0d8-1",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-103595",
+      "t": 1799193600000,
+      "end": 1799193600000,
+      "dayOnly": true,
+      "title": "SBI Yen Stablecoin Rollout",
+      "coins": [
+        "ETH"
+      ],
+      "category": "Integration",
+      "url": "https://coinmarketcal.com/event/sbi-yen-stablecoin-rollout-08966288-3",
+      "source": "CoinMarketCal · öffentlich"
+    },
+    {
+      "id": "cmc-102197",
+      "t": 1799193600000,
+      "end": 1799280000000,
+      "dayOnly": true,
+      "title": "Fourth Distribution Halving",
+      "coins": [
+        "ULTIMA"
+      ],
+      "category": "Tokenomics",
+      "url": "https://coinmarketcal.com/event/fourth-distribution-halving-46794085-1",
+      "source": "CoinMarketCal · öffentlich"
+    }
+  ]
+}
